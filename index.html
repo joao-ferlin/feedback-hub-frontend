@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">F<span>eedback</span>Hub</a>
+        <span class="header-tag">SUA OPINIÃO IMPORTA</span>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <span class="eyebrow">ESPAÇO DE OPINIÕES</span>
+            <h1>O que você tem a <span>dizer?</span></h1>
+            <p>Compartilhe suas experiências, ideias e sugestões. Sua opinião faz a diferença!</p>
+        </section>
+
+        <section class="form-card">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">NOVO FEEDBACK</span>
+                    <h2>Deixe sua mensagem</h2>
+                </div>
+                <span class="heading-icon">✎</span>
+            </div>
+
+            <form id="feedback-form">
+                <label for="name">Seu nome</label>
+                <input type="text" id="name" placeholder="Como podemos te chamar?" maxlength="60" required>
+
+                <label for="message">Seu feedback</label>
+                <textarea id="message" placeholder="Conte aqui sua opinião..." rows="4" maxlength="1000" required></textarea>
+
+                <div class="form-footer">
+                    <span id="char-count">0 / 1000</span>
+                    <button type="submit" id="submit-button">Publicar feedback →</button>
+                </div>
+                <p id="form-status" role="status"></p>
+            </form>
+        </section>
+
+        <section class="feedback-section">
+            <div class="list-heading">
+                <div>
+                    <span class="eyebrow">COMUNIDADE</span>
+                    <h2>Feedbacks publicados</h2>
+                </div>
+                <span class="feedback-count" id="feedback-count">0 mensagens</span>
+            </div>
+            <div id="feedback-list" class="feedback-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <strong>Feedback Hub</strong>
+        <p>Um espaço para ouvir, compartilhar e melhorar.</p>
+        <small>Projeto desenvolvido para o curso de Programador Web.</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
