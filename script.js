@@ -1,4 +1,4 @@
-const API_URL = 'https://feedback-hub-backend.onrender.com/api/feedbacks';
+const API_URL = 'https://feedback-hub-backend-dq5d.onrender.com/api/feedbacks';
 
 const form = document.getElementById('feedback-form');
 const nameInput = document.getElementById('name');
